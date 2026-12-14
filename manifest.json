@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "jwh.diva-eq",
+  "name": "DIVA EQ",
+  "version": "1.0.0",
+  "author": "jwh",
+  "description": "Spectrum analyser in the bar that dances while DIVA speaks (and while she listens).",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Widget.qml"
+  },
+  "barWidget": {
+    "displayName": "DIVA EQ",
+    "description": "Live voice spectrum for DIVA",
+    "category": "Audio",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "barCount": 13,
+      "barWidth": 2,
+      "barGap": 2,
+      "idleMode": "pulse",
+      "scale": 1.0
+    },
+    "schema": [
+      {
+        "key": "barCount",
+        "type": "int",
+        "label": "Bars"
+      },
+      {
+        "key": "barWidth",
+        "type": "int",
+        "label": "Bar width (px)"
+      },
+      {
+        "key": "barGap",
+        "type": "int",
+        "label": "Bar gap (px)"
+      },
+      {
+        "key": "idleMode",
+        "type": "string",
+        "label": "When silent: pulse | flat | hide"
+      },
+      {
+        "key": "scale",
+        "type": "string",
+        "label": "Size multiplier (1.1 = 10% bigger)"
+      }
+    ]
+  }
+}
